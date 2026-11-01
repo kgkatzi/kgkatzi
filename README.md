@@ -25,11 +25,6 @@ I'm particularly interested in **AI/ML Engineering, Generative AI, Computer Visi
 - **[Case Data Management Web Application](https://github.com/Nantina/database-web-app)** — Developed a full-stack web application using Flask, Angular, and MySQL for managing structured case data.
 
 ### Computer Vision & Machine Learning
-
-- **[Traffic Intelligence](https://github.com/kgkatzi/Traffic-Intelligence)** — Developed a computer vision system using YOLO and OpenCV for vehicle detection, tracking, counting, and speed estimation experiments.
-
-- **[Legal Document Information Extraction](https://github.com/kgkatzi/Legal-Document-Information-Extraction)** — Built an application using Python, the Gemini API, and Streamlit to extract structured information from legal document PDFs.
-
 - **[Neural Networks from Scratch](https://github.com/kgkatzi/mlp_from_scratch)** — Implemented MLP, SVM, and RBF models from scratch in Python to explore machine learning algorithms and their underlying mathematics.
 
 - **[OCR — Optical Character Recognition](https://github.com/kgkatzi/OCR)** — Developed an image-to-text recognition system in MATLAB using k-NN, achieving over 95% accuracy.
