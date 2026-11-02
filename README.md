@@ -31,21 +31,22 @@ I'm particularly interested in **AI/ML Engineering, Generative AI, Computer Visi
 
 - **[Image Registration](https://github.com/kgkatzi/Image-Registration)** — Implemented feature-based satellite image alignment using MATLAB.
 
+- **[DNG2RGB](https://github.com/kgkatzi/DNG2RGB)** — Developed a MATLAB application for converting raw DNG images to RGB using white balancing, interpolation, and color space conversion.
+
+
 ### Robotics, Control & Systems
 
 - **[Robotics Kinematic Control](https://github.com/kgkatzi/Robotics)** — Developed a 6-DOF robotic arm controller using MATLAB's Robotics Toolbox for trajectory tracking.
 
 - **[Black Box Parameter Estimation](https://github.com/kgkatzi/black-box)** — Implemented system identification techniques in MATLAB, including linearity verification, offline and online parameter estimation, and performance evaluation.
 
-- **[DNG2RGB](https://github.com/kgkatzi/DNG2RGB)** — Developed a MATLAB application for converting raw DNG images to RGB using white balancing, interpolation, and color space conversion.
+- **[Genetic Algorithm Optimization](https://github.com/kgkatzi/genetic)** — Implemented a genetic algorithm in MATLAB using selection, crossover, mutation, and fitness evaluation.
 
 ### Team Projects
 
 - **[KitchenGuard — Arduino Project](https://github.com/kgkatzi/KitchenGuard-Arduino-Project)** — Designed an Arduino-based monitoring system for detecting kitchen hazards, integrating sensors, wireless communication, LCD alerts, and buzzer notifications.
 
 - **[UART Communication System](https://github.com/kgkatzi/Uart)** — Implemented a UART transmitter and receiver in Verilog, including baud rate control, error detection, and LED output.
-
-- **[Genetic Algorithm Optimization](https://github.com/kgkatzi/genetic)** — Implemented a genetic algorithm in MATLAB using selection, crossover, mutation, and fitness evaluation.
 
 ## 💻 Languages
 
