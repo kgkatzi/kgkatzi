@@ -2,9 +2,9 @@
 
 I'm an **Electrical and Computer Engineering graduate** from **Aristotle University of Thessaloniki**, with a background in **Machine Learning, Computer Vision, Robotics, and Software Engineering**.
 
-Currently working as an **Data Scientist at Vodafone**, developing and maintaining machine learning solutions for large-scale customer data. My experience includes production ML pipelines, daily model inference, predictive modeling, and data processing using Python, SQL, PySpark, and Google Cloud.
+Currently working as a **Data Scientist at Vodafone**, developing and maintaining machine learning solutions for large-scale customer data. My experience includes production ML pipelines, predictive modeling, daily model inference, and distributed data processing using Python, SQL, PySpark, and Google Cloud.
 
-I'm particularly interested in **AI/ML Engineering, Generative AI, Computer Vision, Backend Development, and Robotics Software**. I enjoy building practical applications that combine machine learning with reliable software architecture.
+Alongside my professional work, I build practical software and robotics projects, focusing on **Robotics Software Engineering, AI/ML Engineering, Computer Vision, and Backend Development**. I'm particularly interested in combining intelligent algorithms with reliable software systems and real-world robotic applications.
 
 ## 📫 Connect with Me
 
@@ -12,9 +12,17 @@ I'm particularly interested in **AI/ML Engineering, Generative AI, Computer Visi
 - 💼 [LinkedIn](https://www.linkedin.com/in/gkatzi-konstantina/)
 - 🐙 [GitHub](https://github.com/kgkatzi)
 
-## 🛠️ Featured Projects
+---
 
-### AI Engineering & Backend Development
+# 🛠️ Featured Projects
+
+## 🤖 Robotics & Autonomous Systems
+
+- **[ROS 2 LiDAR Obstacle Avoidance](https://github.com/kgkatzi/ros2-lidar-obstacle-avoidance)** — Developed a Dockerized differential-drive mobile robot that detects and avoids obstacles using 2D LiDAR. Built with ROS 2 Humble, C++17, Gazebo Fortress, RViz2, and Docker. Implemented a modular C++ controller, ROS 2 node integration, configurable parameters, fail-safe behavior, and a lightweight simulation environment with automated tests.
+
+- **[Robotics Kinematic Control](https://github.com/kgkatzi/Robotics)** — Developed a 6-DOF robotic arm controller using MATLAB's Robotics Toolbox, implementing forward and inverse kinematics and trajectory tracking.
+
+## 🧠 AI Engineering, Generative AI & Backend Development
 
 - **[RAG Chatbot](https://github.com/kgkatzi/rag-chatbot)** — Built a Retrieval-Augmented Generation application using FastAPI, PostgreSQL, ChromaDB, and Google Gemini. Includes document ingestion, PDF processing, semantic retrieval, conversation history, source references, database migrations, automated tests, and Docker-based deployment.
 
@@ -24,8 +32,7 @@ I'm particularly interested in **AI/ML Engineering, Generative AI, Computer Visi
 
 - **[Case Data Management Web Application](https://github.com/Nantina/database-web-app)** — Developed a full-stack web application using Flask, Angular, and MySQL for managing structured case data.
 
-### Computer Vision & Machine Learning
-- **[Neural Networks from Scratch](https://github.com/kgkatzi/mlp_from_scratch)** — Implemented MLP, SVM, and RBF models from scratch in Python to explore machine learning algorithms and their underlying mathematics.
+## 👁️ Computer Vision & Image Processing
 
 - **[OCR — Optical Character Recognition](https://github.com/kgkatzi/OCR)** — Developed an image-to-text recognition system in MATLAB using k-NN, achieving over 95% accuracy.
 
@@ -33,22 +40,25 @@ I'm particularly interested in **AI/ML Engineering, Generative AI, Computer Visi
 
 - **[DNG2RGB](https://github.com/kgkatzi/DNG2RGB)** — Developed a MATLAB application for converting raw DNG images to RGB using white balancing, interpolation, and color space conversion.
 
+## 📊 Machine Learning & Optimization
 
-### Robotics, Control & Systems
-
-- **[Robotics Kinematic Control](https://github.com/kgkatzi/Robotics)** — Developed a 6-DOF robotic arm controller using MATLAB's Robotics Toolbox for trajectory tracking.
-
-- **[Black Box Parameter Estimation](https://github.com/kgkatzi/black-box)** — Implemented system identification techniques in MATLAB, including linearity verification, offline and online parameter estimation, and performance evaluation.
+- **[Neural Networks from Scratch](https://github.com/kgkatzi/mlp_from_scratch)** — Implemented MLP, SVM, and RBF models from scratch in Python to explore machine learning algorithms and their underlying mathematics.
 
 - **[Genetic Algorithm Optimization](https://github.com/kgkatzi/genetic)** — Implemented a genetic algorithm in MATLAB using selection, crossover, mutation, and fitness evaluation.
 
-### Team Projects
+- **[Black Box Parameter Estimation](https://github.com/kgkatzi/black-box)** — Implemented system identification techniques in MATLAB, including linearity verification, offline and online parameter estimation, and performance evaluation.
+
+## ⚡ Embedded Systems & Digital Design
 
 - **[KitchenGuard — Arduino Project](https://github.com/kgkatzi/KitchenGuard-Arduino-Project)** — Designed an Arduino-based monitoring system for detecting kitchen hazards, integrating sensors, wireless communication, LCD alerts, and buzzer notifications.
 
 - **[UART Communication System](https://github.com/kgkatzi/Uart)** — Implemented a UART transmitter and receiver in Verilog, including baud rate control, error detection, and LED output.
 
-## 💻 Languages
+---
+
+# 💻 Technical Skills
+
+## 👩‍💻 Programming Languages
 
 <p align="left">
   <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
@@ -60,7 +70,17 @@ I'm particularly interested in **AI/ML Engineering, Generative AI, Computer Visi
   <img src="https://img.shields.io/badge/Verilog-8A4A3B?style=for-the-badge" alt="Verilog" />
 </p>
 
-## 🤖 AI / Machine Learning
+## 🤖 Robotics & Simulation
+
+<p align="left">
+  <img src="https://img.shields.io/badge/ROS_2-22314E?style=for-the-badge&logo=ros&logoColor=white" alt="ROS 2" />
+  <img src="https://img.shields.io/badge/Gazebo-FF6F00?style=for-the-badge" alt="Gazebo" />
+  <img src="https://img.shields.io/badge/RViz2-555555?style=for-the-badge" alt="RViz2" />
+  <img src="https://img.shields.io/badge/Robotics_Toolbox-00599C?style=for-the-badge" alt="Robotics Toolbox" />
+  <img src="https://img.shields.io/badge/Arduino-00979D?style=for-the-badge&logo=arduino&logoColor=white" alt="Arduino" />
+</p>
+
+## 🧠 AI & Machine Learning
 
 <p align="left">
   <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white" alt="PyTorch" />
@@ -88,7 +108,7 @@ I'm particularly interested in **AI/ML Engineering, Generative AI, Computer Visi
   <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="Linux" />
 </p>
 
-## 📊 Data & Cloud
+## 📊 Data Engineering & Cloud
 
 <p align="left">
   <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy" />
