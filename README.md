@@ -59,6 +59,7 @@ Alongside my professional work, I build practical software and robotics projects
 ---
 
 💻 Technical Skills
+
 👩‍💻 Programming Languages
 <p align="left">
   <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
