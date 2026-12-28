@@ -1,6 +1,6 @@
 # Hi, I'm Konstantina Gkatzi 👋
 
-I'm an **Electrical and Computer Engineering graduate** from **Aristotle University of Thessaloniki**, with a background in **Machine Learning, Computer Vision, Robotics, and Software Engineering**.
+I'm an **Electrical and Computer Engineer** from **Aristotle University of Thessaloniki**, with a background in **Machine Learning, Computer Vision, Robotics, and Software Engineering**.
 
 Currently working as a **Data Scientist at Vodafone**, developing and maintaining machine learning solutions for large-scale customer data. My experience includes production ML pipelines, predictive modeling, daily model inference, and distributed data processing using Python, SQL, PySpark, and Google Cloud.
 
